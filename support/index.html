@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ — Desk Cards for macOS</title>
+  <meta name="description" content="Support, setup instructions, keyboard shortcuts, and troubleshooting FAQ for Desk Cards on macOS.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f5;
+      --surface: #ffffff;
+      --text: #1c1c1e;
+      --muted: #55555a;
+      --border: #e2e0d8;
+      --accent: #0066cc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141517;
+        --surface: #1e2024;
+        --text: #f2f2f7;
+        --muted: #a9abb3;
+        --border: #32353b;
+        --accent: #4da3ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    header .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--text);
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    h1 {
+      margin: 28px 0 8px;
+      font-size: 1.9rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 24px;
+    }
+    .contact-box {
+      margin: 24px 0;
+      padding: 20px 24px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    h2 {
+      margin: 30px 0 10px;
+      font-size: 1.25rem;
+    }
+    h3 {
+      margin: 20px 0 6px;
+      font-size: 1.05rem;
+    }
+    p, ul, table {
+      margin: 0 0 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.94rem;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    kbd, code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">Desk Cards</a>
+      <nav aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="./" aria-current="page">Support &amp; FAQ</a>
+        <a href="../privacy/">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Desk Cards Support</h1>
+      <p class="meta">Version 1.0 &middot; Requires macOS 14.0 Sonoma or later</p>
+
+      <div class="contact-box">
+        <p style="margin:0 0 8px;"><strong>Need direct assistance or want to report a bug?</strong></p>
+        <p style="margin:0;">Email developer support at <a href="mailto:kmccaff@gmail.com?subject=Desk%20Cards%20Support">kmccaff@gmail.com</a> or open an issue on <a href="https://github.com/KslayLaw80/desk-cards/issues" rel="noopener noreferrer">GitHub Issues</a>. Typical response time is 1&ndash;2 business days.</p>
+      </div>
+
+      <h2>Getting Started</h2>
+      <ol>
+        <li><strong>Allow Apple Notes Access:</strong> On first launch, macOS asks permission for Desk Cards to control Apple Notes. Click <strong>Allow</strong>. (Make sure Apple Notes has at least one enabled account, such as iCloud or On My Mac.)</li>
+        <li><strong>Pin a Note:</strong> Select any note in the <em>Your desk cards</em> window or click <strong>+ New sticky</strong> to place a live card on your desktop.</li>
+        <li><strong>Float &amp; Style:</strong> Click the float icon in a card&rsquo;s titlebar to keep it above other windows, and use the <strong>Style</strong> menu to pick a Paper Color or custom font.</li>
+      </ol>
+
+      <h2>Keyboard Shortcuts</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Action</th>
+            <th>Shortcut</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>New Sticky Note</td><td><kbd>&#8984;N</kbd></td></tr>
+          <tr><td>Open Existing Note Picker</td><td><kbd>&#8984;O</kbd></td></tr>
+          <tr><td>Show Desk Picker</td><td><kbd>&#8984;0</kbd></td></tr>
+          <tr><td>Keep Card on Top (Float)</td><td><kbd>&#8997;&#8984;T</kbd></td></tr>
+          <tr><td>Bold / Italic / Underline</td><td><kbd>&#8984;B</kbd> / <kbd>&#8984;I</kbd> / <kbd>&#8984;U</kbd></td></tr>
+          <tr><td>Sticky Font Panel / Bigger / Smaller / Default Size</td><td><kbd>&#8984;T</kbd> / <kbd>&#8984;+</kbd> / <kbd>&#8984;-</kbd> / <kbd>&#8997;&#8984;0</kbd></td></tr>
+          <tr><td>Edit Current Card in Apple Notes</td><td><kbd>&#8679;&#8984;O</kbd></td></tr>
+          <tr><td>Close Card Window (keeps saved style &amp; position)</td><td><kbd>&#8984;W</kbd></td></tr>
+          <tr><td>Unpin Card from Desk (never deletes note in Notes)</td><td><kbd>&#8679;&#8984;&#9003;</kbd></td></tr>
+        </tbody>
+      </table>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>Automation permission was declined—how do I re-enable it?</h3>
+      <p>Click <strong>Open Automation Settings&hellip;</strong> inside Desk Cards (or open <strong>Help &rarr; Open Automation Settings&hellip;</strong>), then toggle on <strong>Notes</strong> under <strong>Desk Cards</strong> in <em>System Settings &rarr; Privacy &amp; Security &rarr; Automation</em>.</p>
+
+      <h3>Why does a card say &ldquo;Read-only&rdquo; or &ldquo;Locked note&rdquo;?</h3>
+      <p>To prevent accidental loss of rich content, notes that are password-locked, shared with collaborators, or contain embedded attachments/checklists open as read-only cards. Click <strong>Edit in Notes</strong> (<kbd>&#8679;&#8984;O</kbd>) to edit them directly in Apple Notes.</p>
+
+      <h3>What is the difference between Close Window (<kbd>&#8984;W</kbd>) and Unpin?</h3>
+      <p>Closing a card window hides it from your desktop while remembering its paper color, font, size, and screen position for the next time you open that note. Clicking the titlebar pin icon (or pressing <kbd>&#8679;&#8984;&#9003;</kbd>) unpins the card from your desk layout. Neither action ever deletes your note from Apple Notes.</p>
+
+      <h3>What do &ldquo;Retry save&rdquo; and &ldquo;Reload&rdquo; mean?</h3>
+      <p>Desk Cards checks that a note hasn&rsquo;t changed in Apple Notes before writing your edits. If the same note was modified on another device or directly in Apple Notes while you were typing, Desk Cards protects both versions: copy your local draft text if needed, then click <strong>Reload</strong> to pull the latest version from Apple Notes (or <strong>Retry save</strong> if Apple Notes was temporarily busy).</p>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Kevin McCaffrey (BosTechNerd). All rights reserved.</span>
+      <span><a href="../">Overview</a> &middot; <a href="../privacy/">Privacy Policy</a></span>
+    </footer>
+  </div>
+</body>
+</html>

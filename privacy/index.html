@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Desk Cards for macOS</title>
+  <meta name="description" content="Privacy Policy for Desk Cards on macOS. Desk Cards collects zero personal data, zero telemetry, and performs zero tracking.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f5;
+      --surface: #ffffff;
+      --text: #1c1c1e;
+      --muted: #55555a;
+      --border: #e2e0d8;
+      --accent: #0066cc;
+      --badge-bg: #e4f3e0;
+      --badge-text: #185a26;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141517;
+        --surface: #1e2024;
+        --text: #f2f2f7;
+        --muted: #a9abb3;
+        --border: #32353b;
+        --accent: #4da3ff;
+        --badge-bg: #234229;
+        --badge-text: #b7ebc0;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    header .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--text);
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .summary-box {
+      margin: 28px 0;
+      padding: 20px 24px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 28px 0 8px;
+      font-size: 1.9rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0 0 24px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+    }
+    p, ul {
+      margin: 0 0 16px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="../">Desk Cards</a>
+      <nav aria-label="Primary">
+        <a href="../">Overview</a>
+        <a href="../support/">Support &amp; FAQ</a>
+        <a href="./" aria-current="page">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 5, 2026 &middot; Application: <strong>Desk Cards</strong> (<code>com.bostechnerd.DeskCards</code>)</p>
+
+      <div class="summary-box">
+        <span class="badge">Data Not Collected</span>
+        <p style="margin:0;"><strong>Plain-English Summary:</strong> Desk Cards runs entirely locally on your Mac. We do not collect, transmit, store on external servers, share, or sell your personal information, note contents, or usage data. Desk Cards contains zero analytics SDKs, zero advertising identifiers, and zero network telemetry.</p>
+      </div>
+
+      <h2>1. Information We Do Not Collect</h2>
+      <p>Desk Cards makes no background or automatic network connections (clicking <em>Privacy Policy</em> or <em>Desk Cards Support</em> in the Help menu simply opens those pages in your default web browser) and embeds no third-party analytics, crash reporting, or advertising frameworks. Neither Kevin McCaffrey (BosTechNerd) nor any third party receives:</p>
+      <ul>
+        <li>Your Apple Notes titles, bodies, attachments, or metadata;</li>
+        <li>Your Apple Account (iCloud) or email credentials;</li>
+        <li>Device identifiers, IP addresses, location data, or usage analytics;</li>
+        <li>Cross-app or cross-site tracking data (<code>NSPrivacyTracking = false</code>).</li>
+      </ul>
+
+      <h2>2. How Apple Notes Integration Works</h2>
+      <p>When you grant macOS Automation permission, Desk Cards communicates locally on your Mac with Apple&rsquo;s built-in <strong>Notes</strong> app using Apple Events solely to:</p>
+      <ul>
+        <li>Display the list of non-deleted note titles so you can choose which notes to pin;</li>
+        <li>Create a new note in Apple Notes when you click <strong>+ New sticky</strong>;</li>
+        <li>Read and sync text and basic inline formatting (Bold, Italic, Underline) for the specific notes you open as desktop cards.</li>
+      </ul>
+      <p>Password-protected notes are never unlocked or written by Desk Cards. Notes with attachments or shared collaborators open as read-only cards to preserve rich content integrity; clicking <strong>Edit in Notes</strong> hands off directly to Apple Notes. Any cloud synchronization of your notes occurs exclusively through your own Apple Notes / iCloud settings governed by Apple&rsquo;s Privacy Policy.</p>
+
+      <h2>3. Local On-Device Storage</h2>
+      <p>To remember your desktop layout and prevent data loss if your Mac restarts or the app closes unexpectedly, Desk Cards stores the following data strictly locally inside your macOS user account&rsquo;s app container:</p>
+      <ul>
+        <li><strong>Card Layout Preferences:</strong> Opaque Apple Notes identifiers, window coordinates, paper color, font selection, and Keep-on-Top state (stored in <code>placements.json</code> and app-scoped <code>UserDefaults</code> under Apple Required Reason <code>CA92.1</code>).</li>
+        <li><strong>Crash-Safe Recovery Drafts:</strong> If a card has unsaved or conflicted edits not yet confirmed by Apple Notes, a temporary local draft (<code>0600</code> owner-only permissions) is kept in the app&rsquo;s local <code>Application Support/Drafts</code> folder and automatically deleted as soon as the save completes or you discard the draft.</li>
+        <li><strong>Temporary Save Payloads:</strong> Short-lived write buffers created with <code>0600</code> permissions in the app&rsquo;s temporary directory are deleted immediately after each write and swept on launch.</li>
+      </ul>
+
+      <h2>4. Your Choices &amp; Controls</h2>
+      <ul>
+        <li><strong>Revoke Automation Access:</strong> You can disable Desk Cards&rsquo; access to Apple Notes at any time in <strong>System Settings &rarr; Privacy &amp; Security &rarr; Automation</strong>.</li>
+        <li><strong>Remove Local Data:</strong> Unpinning a card removes its saved layout entry without deleting your note in Apple Notes. Uninstalling Desk Cards and deleting its container folder removes all local preferences and recovery drafts from your Mac.</li>
+      </ul>
+
+      <h2>5. Documentation Website Privacy</h2>
+      <p>These static documentation pages are hosted via GitHub Pages without cookies, analytics scripts, or third-party trackers. Standard web server access logs maintained by GitHub for security and reliability are governed by the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub Privacy Statement</a>.</p>
+
+      <h2>6. Changes to This Policy &amp; Contact</h2>
+      <p>If Desk Cards&rsquo; data practices ever change in a future version, this policy will be updated prior to release with a revised effective date. For privacy questions or support requests, contact Kevin McCaffrey at <a href="mailto:kmccaff@gmail.com">kmccaff@gmail.com</a> or visit our <a href="../support/">Support page</a>.</p>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Kevin McCaffrey (BosTechNerd). All rights reserved.</span>
+      <span><a href="../">Overview</a> &middot; <a href="../support/">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desk Cards — Live Desktop Cards for Apple Notes on macOS</title>
+  <meta name="description" content="Pin selected Apple Notes as lightweight, two-way synced desktop cards on macOS with Keep on Top, paper themes, and crash-safe local drafts.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #faf9f5;
+      --surface: #ffffff;
+      --card-yellow: #fff2b8;
+      --text: #1c1c1e;
+      --muted: #55555a;
+      --border: #e2e0d8;
+      --accent: #0066cc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141517;
+        --surface: #1e2024;
+        --card-yellow: #473d1c;
+        --text: #f2f2f7;
+        --muted: #a9abb3;
+        --border: #32353b;
+        --accent: #4da3ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    header .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-decoration: none;
+      color: var(--text);
+    }
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+    nav a, a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    nav a:hover, a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      margin: 36px 0 28px;
+      padding: 28px;
+      border-radius: 14px;
+      background: var(--card-yellow);
+      border: 1px solid var(--border);
+    }
+    .hero h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 1.08rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin: 28px 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    footer {
+      margin-top: 44px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">Desk Cards</a>
+      <nav aria-label="Primary">
+        <a href="./support/">Support &amp; FAQ</a>
+        <a href="./privacy/">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Your Apple Notes, pinned right on your Mac desktop.</h1>
+        <p>Desk Cards turns the Apple Notes you choose into clean, two-way synced desktop cards with Always-on-Top floating, high-contrast Light &amp; Dark paper palettes, and crash-safe local draft protection.</p>
+      </section>
+
+      <section class="grid" aria-label="Key Features">
+        <article class="card">
+          <h2>Two-Way Apple Notes Sync</h2>
+          <p>Works directly with your existing iCloud and On My Mac notes using native macOS Automation—no separate cloud account required.</p>
+        </article>
+        <article class="card">
+          <h2>Keep on Top &amp; Paper Themes</h2>
+          <p>Float reference cards above active windows (<code>&#8997;&#8984;T</code>) and customize each card with five WCAG AAA Light &amp; Dark paper colors and fonts.</p>
+        </article>
+        <article class="card">
+          <h2>Conflict &amp; Crash Safe</h2>
+          <p>Unsaved edits are journaled locally on your Mac and verified before writing so concurrent edits in Apple Notes are never silently overwritten.</p>
+        </article>
+        <article class="card">
+          <h2>100% On-Device Privacy</h2>
+          <p>Zero analytics, zero tracking, zero external servers. Your notes never leave your Mac through Desk Cards.</p>
+        </article>
+      </section>
+
+      <p>Need help setting up Apple Notes permissions or learning keyboard shortcuts? Visit <a href="./support/">Desk Cards Support</a> or review our <a href="./privacy/">Privacy Policy</a>.</p>
+    </main>
+
+    <footer>
+      <span>&copy; 2026 Kevin McCaffrey (BosTechNerd). All rights reserved.</span>
+      <span>macOS 14.0 Sonoma or later &middot; Universal (Apple Silicon &amp; Intel)</span>
+    </footer>
+  </div>
+</body>
+</html>
